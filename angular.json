@@ -2,11 +2,12 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": false
   },
   "newProjectRoot": "projects",
   "projects": {
-    "inscription": {
+    "multi-steps-form": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "inscription:build:production"
+              "buildTarget": "multi-steps-form:build:production"
             },
             "development": {
-              "buildTarget": "inscription:build:development"
+              "buildTarget": "multi-steps-form:build:development"
             }
           },
           "defaultConfiguration": "development"

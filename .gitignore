@@ -42,3 +42,6 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Clé de licence PrimeUI (copier primeng.license.example.ts)
+/src/app/core/config/primeng.license.ts

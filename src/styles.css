@@ -1,1 +1,15 @@
-/* You can add global styles to this file, and also import other style files */
+@layer theme, base, primeng, components, utilities;
+@import 'tailwindcss';
+@import 'tailwindcss-primeui';
+
+/* Même sélecteur que `darkModeSelector` dans primeng.config.ts. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+}

@@ -1,6 +1,14 @@
-# Inscription
+# multi-steps-form
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+
+## PrimeUI license key
+
+PrimeNG needs a license key, which is not committed. After cloning, create your local file and put your own key in it:
+
+```bash
+cp src/app/core/config/primeng.license.example.ts src/app/core/config/primeng.license.ts
+```
 
 ## Development server
 

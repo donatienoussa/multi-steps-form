@@ -1,13 +1,24 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="utf-8">
-  <title>Inscription</title>
+  <title>Multi-step-form</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <script>
+    // Applique le thème avant le premier rendu pour éviter un flash (voir theme.service.ts).
+    (() => {
+      let theme = null;
+      try {
+        theme = localStorage.getItem('theme');
+      } catch {}
+      const sombre = theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.toggle('dark', sombre);
+    })();
+  </script>
 </head>
-<body>
+<body class="bg-slate-50 text-slate-800 dark:bg-zinc-950 dark:text-zinc-100">
   <app-root></app-root>
 </body>
 </html>
