@@ -1,7 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "angular",
-  "buildCommand": "printf \"export const PRIMEUI_LICENSE = '%s';\\n\" \"${PRIMEUI_LICENSE:?variable manquante}\" > src/app/core/config/primeng.license.ts && npm run build",
   "outputDirectory": "dist/multi-steps-form/browser",
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
